@@ -3,10 +3,14 @@
   "version": "0.1.0",
   "description": "Verify email addresses from your terminal: format, DNS, MX and a real SMTP mailbox probe. Every inquiry is saved to a local SQLite database.",
   "keywords": ["email", "email-verification", "smtp", "mx", "cli", "sqlite"],
+  "author": "Rakha (https://rakha.id)",
+  "homepage": "https://github.com/prinatarakha/email-checker-cli#readme",
+  "repository": { "type": "git", "url": "git+https://github.com/prinatarakha/email-checker-cli.git" },
   "license": "MIT",
   "type": "module",
   "bin": { "email-checker": "./bin/email-checker.js" },
-  "files": ["bin", "src", "README.md", "LICENSE"],
+  "files": [
+    "bin", "src", "README.md", "SKILL.md", "LICENSE"],
   "engines": { "node": ">=22.13" },
   "scripts": {
     "start": "node bin/email-checker.js",

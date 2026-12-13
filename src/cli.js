@@ -50,7 +50,9 @@ EXIT CODES
   0  every address is valid     1  at least one is invalid
   2  none invalid, but at least one risky or unknown     64  usage error
 
-Probing sends no email: it stops before DATA. Use it only on addresses you are allowed to check.`
+Probing sends no email: it stops before DATA. Use it only on addresses you are allowed to check.
+
+Created by Rakha · https://rakha.id · https://github.com/prinatarakha/email-checker-cli`
 
 const OPTIONS = {
   smtp: { type: "boolean" },

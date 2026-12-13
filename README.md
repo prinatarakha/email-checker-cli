@@ -12,6 +12,8 @@ local SQLite database, so you keep a history and the latest status of every addr
 - Tells you when your network blocks port 25 (`email-checker doctor`) instead of silently guessing
 - Colour terminal output, `--json` for scripts, CSV/JSON export from the database
 
+> Created by [Rakha](https://rakha.id).
+
 ```
 $ email-checker no-such-person-8271@gmail.com
 ✖ Invalid  no-such-person-8271@gmail.com
@@ -41,6 +43,19 @@ MAILBOX
   – Catch-all        Skipped: the mailbox wasn't confirmed, so there is nothing to compare.
 ```
 
+## Use it with your AI agent
+
+Don't want to read docs? Give your AI agent (Claude, ChatGPT, Cursor, Codex, …) this file and tell it what to
+check. It installs the tool, tests your network and runs the checks for you:
+
+[`SKILL.md`](SKILL.md) · raw link: `https://raw.githubusercontent.com/prinatarakha/email-checker-cli/main/SKILL.md`
+
+> Install this and check whether jane@example.com is a real email.
+
+For Claude Code, copy it in as a skill: `mkdir -p ~/.claude/skills/email-checker && curl -fsSL https://raw.githubusercontent.com/prinatarakha/email-checker-cli/main/SKILL.md -o ~/.claude/skills/email-checker/SKILL.md`
+
+The agent has to be able to run commands on your computer, because the mailbox check must run from your own network.
+
 ## Requirements
 
 - Node.js **22.13 or newer** (for `node:sqlite` without flags)
@@ -53,6 +68,8 @@ git clone https://github.com/prinatarakha/email-checker-cli.git
 cd email-checker-cli
 npm link            # puts `email-checker` on your PATH (or run `node bin/email-checker.js`)
 ```
+
+Or run it without installing anything: `npx -y github:prinatarakha/email-checker-cli jane@example.com`
 
 ## Usage
 
@@ -183,6 +200,10 @@ src/address.js, dns.js, lists.js, render.js
 
 This is the standalone, local version of the [Email Checker](https://tools.rakha.id/email-checker) tool on
 tools.rakha.id, which can't do the mailbox step because Cloudflare Workers can't open port 25.
+
+## Credits
+
+Created by **[Rakha](https://rakha.id)** ([@prinatarakha](https://github.com/prinatarakha)).
 
 ## License
 
